@@ -10,11 +10,11 @@ Contents: process; uploads; checklists by service; exit permit; offices.
 2. Choose the service, fill the form, upload photo and documents. It is not submitted until uploads succeed.
 3. An officer reviews it, then asks by email or SMS for payment, corrections or more documents. **Check email daily**: delay in paying, uploading or attending an interview can itself be penalised.
 4. Pay online. The fee is set after review; no reliable public table was found.
-5. The RC/RP, extension or exit permit arrives by email and can be downloaded.
+5. The RC/RP, extension or exit permit arrives by email. Save a copy.
 
 - No visit unless called. In a real emergency go to the office directly, and insist on an **electronic** record, since manual papers cause trouble at the airport.
 - Apply at least 2 weeks ahead [O]; 60 days is safer for extensions [S].
-- The portal says to apply personally and warns against agents promising speed. An adviser can prepare documents and guide, while the client files from their own account. Do not ask clients for their password or codes.
+- The portal says to apply personally and warns against middlemen promising speed. An adviser can prepare documents and guide, while the client files from their own account. Do not ask clients for their password or codes.
 
 ## Uploads [O]
 

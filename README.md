@@ -17,22 +17,13 @@ If you advise other people, have a qualified person review each answer or letter
 - "My baby was born in Goa and we are both British. What do we report, and when?"
 - "Draft a letter to the FRRO explaining my late registration."
 
-## Install
+## Getting started
 
-**Claude Code**
-
-```
-/plugin marketplace add doronsadeh/india-visa-frro
-/plugin install india-visa-frro@doronsadeh-india-visa
-```
-
-To update later: `claude plugin update india-visa-frro@doronsadeh-india-visa`
-
-**Claude on the web or desktop:** download `india-visa-frro-skill.zip` from this repository's Releases page and upload it under Customize > Skills. Code execution must be turned on in Settings > Capabilities. To update, upload the newer ZIP.
+Add the guide from Claude's directory, turn it on, and ask your question. There is nothing else to set up.
 
 ## What it runs and what it does with your data
 
-- It is made only of instructions and reference notes. It contains no scripts or programs. Claude works out dates by following the written steps in `dates.md`, using its own code tool for the arithmetic when it has one.
+- It is made only of instructions and reference notes. It runs nothing. Claude works out dates by following written counting steps, and may use its own built-in tools for the arithmetic.
 - The skill itself collects, stores and sends nothing. Your conversation is handled by Claude under your own account's terms.
 - It asks Claude to recheck changing rules on the web when a search tool is available, searching for the rule and never for names, passport numbers or personal circumstances.
 
@@ -42,7 +33,7 @@ The author receives none of your data. Read the full [Privacy policy](https://gi
 
 ## If something goes wrong
 
-- **The skill doesn't start:** mention "Indian visa" or "FRRO", or run `/india-visa-frro:india-visa-frro` in Claude Code.
+- **The skill doesn't start:** mention "Indian visa" or "FRRO" in your question, and check that the plugin is turned on.
 - **A date looks wrong:** ask Claude to show the count step by step, and check it against a calendar. Counting is more reliable with code execution turned on.
 - **A rule is wrong or out of date, or you have a security concern:** open an issue at https://github.com/doronsadeh/india-visa-frro/issues with a link to the official source. Never post passport numbers or other personal details there.
 

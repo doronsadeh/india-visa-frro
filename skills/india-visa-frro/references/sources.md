@@ -23,7 +23,7 @@ MEA's FRRO pages still describe the repealed 1992 Rules. Do not use them for dea
 
 Old pages still quote late fees of USD 30, ₹500 or ₹5,000. Those predate the 2025 law.
 
-If a PDF comes back unreadable, download it and use `pdftotext`.
+If a PDF comes back unreadable, say so and look for another official copy.
 
 ## Rules and policy text
 

@@ -26,7 +26,7 @@ The author holds no data from your use of the plugin, so there is nothing for th
 
 ## GitHub
 
-The plugin is hosted on GitHub, which handles visits, downloads and issues under its own privacy statement. Issues are public, so never post passport numbers or other personal details there.
+The plugin is hosted on GitHub, which handles visits and issues under its own privacy statement. Issues are public, so never post passport numbers or other personal details there.
 
 ## Children
 

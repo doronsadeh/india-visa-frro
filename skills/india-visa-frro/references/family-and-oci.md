@@ -16,7 +16,7 @@ If an X visa rests on a marriage that ends, the basis goes too. Suggest legal ad
 
 **Not dual citizenship.** A multiple-entry visa, lifelong except for the spouse route, with no FRRO registration for any length of stay [O].
 
-**Eligible** [O: https://ociservices.gov.in/onlineOCI/faq]: foreign citizens who were Indian citizens on or after 26 Jan 1950, were eligible then, or belonged to territory that joined India after 15 Aug 1947; their children, grandchildren and great-grandchildren; minor children of these; minors with an Indian parent; spouses as above.
+**Eligible** [O, [OCI FAQ](https://ociservices.gov.in/onlineOCI/faq)]: foreign citizens who were Indian citizens on or after 26 Jan 1950, were eligible then, or belonged to territory that joined India after 15 Aug 1947; their children, grandchildren and great-grandchildren; minor children of these; minors with an Indian parent; spouses as above.
 
 **Not eligible** [O, same FAQ]
 - Anyone who is or was a citizen of Pakistan or Bangladesh, or whose parent, grandparent or great-grandparent was.
