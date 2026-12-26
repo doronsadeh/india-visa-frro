@@ -32,14 +32,14 @@ To update later: `claude plugin update india-visa-frro@doronsadeh-india-visa`
 
 ## What it runs and what it does with your data
 
-- It is made of instructions and reference notes, plus one Python script, `deadlines.py`, that only does date arithmetic. It needs Python 3 and no packages. The script reads no files and makes no network connections.
+- It is made only of instructions and reference notes. It contains no scripts or programs. Claude works out dates by following the written steps in `dates.md`, using its own code tool for the arithmetic when it has one.
 - The skill itself collects, stores and sends nothing. Your conversation is handled by Claude under your own account's terms.
 - It asks Claude to recheck changing rules on the web when a search tool is available, searching for the rule and never for names, passport numbers or personal circumstances.
 
 ## If something goes wrong
 
 - **The skill doesn't start:** mention "Indian visa" or "FRRO", or run `/india-visa-frro:india-visa-frro` in Claude Code.
-- **Dates aren't calculated:** check that Python 3 is installed, or that code execution is on.
+- **A date looks wrong:** ask Claude to show the count step by step, and check it against a calendar. Counting is more reliable with code execution turned on.
 - **A rule is wrong or out of date, or you have a security concern:** open an issue at https://github.com/doronsadeh/india-visa-frro/issues with a link to the official source. Never post passport numbers or other personal details there.
 
 ## License

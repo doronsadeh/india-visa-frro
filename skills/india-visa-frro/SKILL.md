@@ -47,6 +47,7 @@ If one missing fact would flip the answer, ask for it. Otherwise answer now, sta
 | Which visa, stay limits, extension, conversion, new categories, e-Arrival | `references/visa-types.md` |
 | e-FRRO steps, uploads, document checklists, exit permit | `references/efrro-applications.md` |
 | Marriage to an Indian, X visa, OCI, children | `references/family-and-oci.md` |
+| Any deadline, stay limit, day count or lateness | `references/dates.md` |
 | Writing any letter | `references/letters.md` |
 | Source links, open conflicts, what to recheck | `references/sources.md` |
 
@@ -56,19 +57,11 @@ If you have web access, do a quick check before stating anything that is marked 
 
 If you cannot check, say the information is as of late December 2026.
 
-### 4. Calculate dates with the script
+### 4. Work out dates step by step
 
-Counting 180 days across several trips by hand goes wrong easily, so use the script in this skill's folder (give its full path):
+Counting 180 days across several trips goes wrong easily. **Read `references/dates.md` and follow its steps for every date you give**, doing the arithmetic in code if you can run it. Before using it, settle three things: whether the visa is long or capped, any shorter stay limit printed on it, and every earlier stay this calendar year.
 
-```bash
-python3 scripts/deadlines.py register --arrival 2026-11-01 --visa-type long
-python3 scripts/deadlines.py register --arrival 2026-11-01 --visa-type short --stay 2026-01-05:2026-03-10
-python3 scripts/deadlines.py overstay --last-legal-day 2026-11-30 --exit 2026-12-24
-python3 scripts/deadlines.py extend --expiry 2027-01-31
-python3 scripts/deadlines.py late --deadline 2026-12-03 --filing 2026-12-24
-```
-
-`long` means a visa valid over 180 days with no per-stay limit (typical employment, student, research, one-year medical and attendant). **A 60-day e-Medical or attendant visa is `short`, so check which one they hold.** `short` means valid 180 days or less, or a longer visa that caps each stay. All tourist e-Visas and business visas are `short`. Add `--stay-limit 90` if the visa prints a shorter cap, and `--visa-expiry` whenever it is known. It prints the stay limit and the registration date separately: missing only the second is late registration, not overstay. To test a plan to leave and return, run it again with the planned arrival and all earlier stays. Run with `--help` for the rest. The script counts the arrival day as day 1, which is the cautious reading. Excluding it gives one day later. For a future deadline use the script's date; for a missed one, do not write an exact number of days late into a signed letter, give the arrival date instead.
+The stay limit and the registration date are separate: missing only the second is late registration, not overstay. For a missed deadline, do not write an exact number of days late into a signed letter, give the arrival date instead.
 
 ### 5. Answer in a form that can be forwarded
 

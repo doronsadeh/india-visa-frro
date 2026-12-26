@@ -89,7 +89,7 @@ S.O. 3999(E), 2 Sep 2025 [G], and the same slabs on the e-FRRO portal [O]. These
 - The cap is in the gazette but not shown on the portal. The portal counts part of a year as a full year. Whether the first year is counted too is unclear, so quote ₹2.5 to 3 lakh for anything over a year.
 - Non-registration uses the same slabs, separately from overstay. Both can apply. The table does not say whether days run from the missed deadline or from arrival: count from the deadline, but tell the client to have the next band's amount available if counting from arrival would reach it.
 - For visas capped at 180 days per stay, registration itself is now granted only in emergent circumstances, so a late application may be refused and the person told to leave. Paying is still the usual outcome, but do not promise acceptance.
-- It is also not stated whether the band is fixed by the filing date or the day the FRRO acts, so file well before a band ends. The script prints two possible band ends; give the client the earlier one as the date to file by.
+- It is also not stated whether the band is fixed by the filing date or the day the FRRO acts, so file well before a band ends. There are two possible band ends (see dates.md); give the client the earlier one as the date to file by.
 - Late registration on a valid visa is **not** an overstay. Keep that word out of the letter.
 - The FRRO decides; the Immigration Officer at the airport may also settle up to 30 days.
 - Not available if a similar offence was settled this way in the last **three years** (s. 25(2)) [S]. Send to a lawyer.
