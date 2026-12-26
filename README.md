@@ -36,6 +36,10 @@ To update later: `claude plugin update india-visa-frro@doronsadeh-india-visa`
 - The skill itself collects, stores and sends nothing. Your conversation is handled by Claude under your own account's terms.
 - It asks Claude to recheck changing rules on the web when a search tool is available, searching for the rule and never for names, passport numbers or personal circumstances.
 
+## Privacy
+
+The author receives none of your data. Read the full [Privacy policy](https://github.com/doronsadeh/india-visa-frro/blob/main/PRIVACY.md).
+
 ## If something goes wrong
 
 - **The skill doesn't start:** mention "Indian visa" or "FRRO", or run `/india-visa-frro:india-visa-frro` in Claude Code.
