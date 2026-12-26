@@ -1,0 +1,12 @@
+{
+  "name": "doronsadeh-india-visa",
+  "owner": { "name": "Doron Sadeh" },
+  "metadata": { "description": "An unofficial guide to Indian visas and FRRO registration, as a Claude skill." },
+  "plugins": [
+    {
+      "name": "india-visa-frro",
+      "source": "./",
+      "description": "Unofficial guide to Indian visas and FRRO registration for foreigners. Not certified or legal advice: check with the authorities or legal counsel."
+    }
+  ]
+}
